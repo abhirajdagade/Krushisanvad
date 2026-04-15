@@ -1,0 +1,8 @@
+{
+    "liveServer.settings.ignoreFiles": [
+        "**/*.scss",
+        "**/*.sass",
+        "**/*.ts",
+        "backend/static/xai_plots/**"
+    ]
+}
